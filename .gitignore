@@ -1,0 +1,21 @@
+target/
+
+# Generated C/C++ outputs
+*.o
+*.obj
+*.so
+*.a
+*.out
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE/editor
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

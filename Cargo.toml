@@ -1,0 +1,13 @@
+[package]
+name = "gdbasic"
+version = "0.1.0"
+edition = "2021"
+description = "BASIC-to-C++ transpiler, compiler runner, and debugger CLI"
+readme = "README.md"
+license = "MIT"
+keywords = ["basic", "transpiler", "compiler", "debugger"]
+categories = ["command-line-utilities", "compilers"]
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+regex = "1.11"

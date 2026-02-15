@@ -1,0 +1,24 @@
+#include "basic.h"
+
+int main() {
+    number L = 0;
+    number Q = 0;
+    number Y = 0;
+
+L10: BL(10); REM(LEAP YEAR CHECKER);
+L20: BL(20); PRINT "ENTER YEAR:" SEMI NL;
+L30: BL(30); INPUT(Y);
+L40: BL(40); LET L = 0;
+L50: BL(50); LET Q = INT(Y / 400);
+L60: BL(60); IF(Q * 400 == Y) THEN LET L = 1; ENDIF
+L70: BL(70); IF(Q * 400 == Y) THEN GOTO(120); ENDIF
+L80: BL(80); LET Q = INT(Y / 100);
+L90: BL(90); IF(Q * 100 == Y) THEN GOTO(120); ENDIF
+L100: BL(100); LET Q = INT(Y / 4);
+L110: BL(110); IF(Q * 4 == Y) THEN LET L = 1; ENDIF
+L120: BL(120); IF(L == 1) THEN PRINT "LEAP YEAR" SEMI NL; ENDIF
+L130: BL(130); IF(L == 0) THEN PRINT "COMMON YEAR" SEMI NL; ENDIF
+L140: BL(140); END;
+
+    return 0;
+}

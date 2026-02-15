@@ -1,0 +1,32 @@
+#include "basic.h"
+
+int main() {
+    number I = 0;
+    number MODE = 0;
+    number N = 0;
+    number S = 0;
+    number T = 0;
+
+L10: BL(10); REM(CAESAR CIPHER (NUMERIC SYMBOLS 0..25));
+L20: BL(20); PRINT "1=ENCODE 2=DECODE" SEMI NL;
+L30: BL(30); INPUT(MODE);
+L40: BL(40); PRINT "HOW MANY SYMBOLS" SEMI NL;
+L50: BL(50); INPUT(N);
+L60: BL(60); PRINT "SHIFT (0..25)" SEMI NL;
+L70: BL(70); INPUT(S);
+L80: BL(80); DIM(A, 50);
+L90: BL(90); FOR(I, 1, N) {
+L100: BL(100); INPUT(A[I]);
+L110: BL(110); NEXT;
+L120: BL(120); FOR(I, 1, N) {
+L130: BL(130); LET T = A[I];
+L140: BL(140); IF(MODE == 1) THEN LET T = T + S; ENDIF
+L150: BL(150); IF(MODE == 2) THEN LET T = T - S; ENDIF
+L160: BL(160); IF(T > 25) THEN LET T = T - 26; ENDIF
+L170: BL(170); IF(T < 0) THEN LET T = T + 26; ENDIF
+L180: BL(180); PRINT T SEMI NL;
+L190: BL(190); NEXT;
+L200: BL(200); END;
+
+    return 0;
+}

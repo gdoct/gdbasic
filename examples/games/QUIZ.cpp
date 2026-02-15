@@ -1,0 +1,24 @@
+#include "basic.h"
+
+int main() {
+    number A1 = 0;
+    number A2 = 0;
+    number A3 = 0;
+    number SCORE = 0;
+
+L10: BL(10); REM(SIMPLE QUIZ WITH SCORING);
+L20: BL(20); LET SCORE = 0;
+L30: BL(30); PRINT "Q1: 2 + 2 = ?" SEMI NL;
+L40: BL(40); INPUT(A1);
+L50: BL(50); IF(A1 == 4) THEN LET SCORE = SCORE + 1; ENDIF
+L60: BL(60); PRINT "Q2: CAPITAL OF FRANCE? 1=PARIS 2=ROME 3=MADRID" SEMI NL;
+L70: BL(70); INPUT(A2);
+L80: BL(80); IF(A2 == 1) THEN LET SCORE = SCORE + 1; ENDIF
+L90: BL(90); PRINT "Q3: 5 * 3 = ?" SEMI NL;
+L100: BL(100); INPUT(A3);
+L110: BL(110); IF(A3 == 15) THEN LET SCORE = SCORE + 1; ENDIF
+L120: BL(120); PRINT "SCORE:" SEMI SCORE SEMI "OF 3" SEMI NL;
+L130: BL(130); END;
+
+    return 0;
+}

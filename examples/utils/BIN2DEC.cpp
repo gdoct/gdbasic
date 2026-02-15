@@ -1,0 +1,25 @@
+#include "basic.h"
+
+int main() {
+    number B = 0;
+    number I = 0;
+    number N = 0;
+    number TOTAL = 0;
+
+L10: BL(10); REM(BINARY TO DECIMAL CONVERTER);
+L20: BL(20); PRINT "NUMBER OF BITS:" SEMI NL;
+L30: BL(30); INPUT(N);
+L40: BL(40); LET TOTAL = 0;
+L50: BL(50); FOR(I, 1, N) {
+L60: BL(60); INPUT(B);
+L70: BL(70); IF(B < 0) THEN GOTO(200); ENDIF
+L80: BL(80); IF(B > 1) THEN GOTO(200); ENDIF
+L90: BL(90); LET TOTAL = TOTAL * 2 + B;
+L100: BL(100); NEXT;
+L110: BL(110); PRINT "DECIMAL VALUE:" SEMI TOTAL SEMI NL;
+L120: BL(120); END;
+L200: BL(200); PRINT "BITS MUST BE 0 OR 1" SEMI NL;
+L210: BL(210); END;
+
+    return 0;
+}
